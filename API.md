@@ -1,0 +1,2229 @@
+### Información importante
+
+El proyecto puede sufrir variaciones, la mejor forma de enterarse de los cambios es suscribirse a los issues y esta wiki. 
+
+### /station/{id}
+
+Existen 34 estaciones.
+
+**Ejemplo**
+
+```json
+[
+   {
+      "id":"P001",
+      "altitud":637,
+      "direccion":"C/ General Pardiñas, 166",
+      "latitud":"40Âº 26' 13.254\" N",
+      "latitud_decimal":40.437015,
+      "longitud":"3Âº 40' 47.32\" W",
+      "longitud_decimal":-3.6798112,
+      "nombre_estacion":"Barrio Salamanca",
+      "numero_estacion":1,
+      "tipo_estacion":1,
+      "datos_disponibles":{
+         "acustic":false,
+         "pollution":false,
+         "pollen":[
+            "Aliso",
+            "CupresÃ¡ceas/TaxÃ¡ceas",
+            "Fresno",
+            "Olivo",
+            "Plantago",
+            "Plátano de paseo",
+            "Gramíneas"
+         ]
+      }
+   }
+]
+```
+
+**Importante**
+
+- `tipo_estacion`: Define la estación, para el ajuste en el mapa de capas
+  - `1` Solo polen
+  - `2` Solo polución
+  - `3` Solo acusticas
+  - `4` Mixta: Acustica y Polución
+
+**[Documentación sobre la fuente](https://github.com/Fictizia/aireMAD/wiki/Datos#estaciones)**
+
+**Documentación interactiva del endpoint**
+- [/stations/](http://docs.airemad.apiary.io/#reference/0/list-all-stations-data/all-stations)
+- [/stations/{id}](http://docs.airemad.apiary.io/#reference/0/retrive-station-details/station-p001)
+
+
+### /pollution/{id}
+
+Existen 23 estaciones.
+
+**Ejemplo**
+
+```json
+[
+   {
+      "id":"S004",
+      "name":"Pza. de EspaÃ±a",
+      "S02":{
+         "parameter":"DiÃ³xido de Azufre",
+         "abrebiation":"S02",
+         "date":"2017-06-27T00:00:00.000Z",
+         "technique":"Fluorescencia Ultravioleta",
+         "period":"datos por hora",
+         "values":[
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T00:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T01:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T02:00:00.000Z"
+            },
+            {
+               "valor":4,
+               "estado":"Pasado",
+               "date":"2017-06-27T03:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T04:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T05:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T06:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T07:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T08:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T09:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T10:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T11:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T12:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T13:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T14:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T15:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T16:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T17:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T18:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T19:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T20:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T21:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T22:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T23:00:00.000Z"
+            }
+         ]
+      },
+      "CO":{
+         "parameter":"MonÃ³xido de Cabono",
+         "abrebiation":"CO",
+         "date":"2017-06-27T00:00:00.000Z",
+         "technique":"AbsorciÃ³n Infrarroja",
+         "period":"datos por hora",
+         "values":[
+            {
+               "valor":0.7,
+               "estado":"Pasado",
+               "date":"2017-06-27T00:00:00.000Z"
+            },
+            {
+               "valor":0.4,
+               "estado":"Pasado",
+               "date":"2017-06-27T01:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T02:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T03:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T04:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T05:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T06:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T07:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T08:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T09:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T10:00:00.000Z"
+            },
+            {
+               "valor":0.3,
+               "estado":"Pasado",
+               "date":"2017-06-27T11:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T12:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T13:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T14:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T15:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T16:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T17:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T18:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T19:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T20:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T21:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T22:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T23:00:00.000Z"
+            }
+         ]
+      },
+      "NO":{
+         "parameter":"MonÃ³xido de NitrÃ³geno",
+         "abrebiation":"NO",
+         "date":"2017-06-27T00:00:00.000Z",
+         "technique":"Quimioluminiscencia",
+         "period":"datos por hora",
+         "values":[
+            {
+               "valor":30,
+               "estado":"Pasado",
+               "date":"2017-06-27T00:00:00.000Z"
+            },
+            {
+               "valor":10,
+               "estado":"Pasado",
+               "date":"2017-06-27T01:00:00.000Z"
+            },
+            {
+               "valor":8,
+               "estado":"Pasado",
+               "date":"2017-06-27T02:00:00.000Z"
+            },
+            {
+               "valor":4,
+               "estado":"Pasado",
+               "date":"2017-06-27T03:00:00.000Z"
+            },
+            {
+               "valor":3,
+               "estado":"Pasado",
+               "date":"2017-06-27T04:00:00.000Z"
+            },
+            {
+               "valor":2,
+               "estado":"Pasado",
+               "date":"2017-06-27T05:00:00.000Z"
+            },
+            {
+               "valor":3,
+               "estado":"Pasado",
+               "date":"2017-06-27T06:00:00.000Z"
+            },
+            {
+               "valor":5,
+               "estado":"Pasado",
+               "date":"2017-06-27T07:00:00.000Z"
+            },
+            {
+               "valor":8,
+               "estado":"Pasado",
+               "date":"2017-06-27T08:00:00.000Z"
+            },
+            {
+               "valor":9,
+               "estado":"Pasado",
+               "date":"2017-06-27T09:00:00.000Z"
+            },
+            {
+               "valor":10,
+               "estado":"Pasado",
+               "date":"2017-06-27T10:00:00.000Z"
+            },
+            {
+               "valor":10,
+               "estado":"Pasado",
+               "date":"2017-06-27T11:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T12:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T13:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T14:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T15:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T16:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T17:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T18:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T19:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T20:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T21:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T22:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T23:00:00.000Z"
+            }
+         ]
+      },
+      "NO2":{
+         "parameter":"DiÃ³xido de NitrÃ³geno",
+         "abrebiation":"NO2",
+         "date":"2017-06-27T00:00:00.000Z",
+         "technique":"Quimioluminiscencia",
+         "period":"datos por hora",
+         "values":[
+            {
+               "valor":96,
+               "estado":"Pasado",
+               "date":"2017-06-27T00:00:00.000Z"
+            },
+            {
+               "valor":48,
+               "estado":"Pasado",
+               "date":"2017-06-27T01:00:00.000Z"
+            },
+            {
+               "valor":34,
+               "estado":"Pasado",
+               "date":"2017-06-27T02:00:00.000Z"
+            },
+            {
+               "valor":24,
+               "estado":"Pasado",
+               "date":"2017-06-27T03:00:00.000Z"
+            },
+            {
+               "valor":26,
+               "estado":"Pasado",
+               "date":"2017-06-27T04:00:00.000Z"
+            },
+            {
+               "valor":23,
+               "estado":"Pasado",
+               "date":"2017-06-27T05:00:00.000Z"
+            },
+            {
+               "valor":27,
+               "estado":"Pasado",
+               "date":"2017-06-27T06:00:00.000Z"
+            },
+            {
+               "valor":32,
+               "estado":"Pasado",
+               "date":"2017-06-27T07:00:00.000Z"
+            },
+            {
+               "valor":40,
+               "estado":"Pasado",
+               "date":"2017-06-27T08:00:00.000Z"
+            },
+            {
+               "valor":42,
+               "estado":"Pasado",
+               "date":"2017-06-27T09:00:00.000Z"
+            },
+            {
+               "valor":42,
+               "estado":"Pasado",
+               "date":"2017-06-27T10:00:00.000Z"
+            },
+            {
+               "valor":40,
+               "estado":"Pasado",
+               "date":"2017-06-27T11:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T12:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T13:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T14:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T15:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T16:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T17:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T18:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T19:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T20:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T21:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T22:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T23:00:00.000Z"
+            }
+         ]
+      },
+      "NOX":{
+         "parameter":"Ã“xidos de NitrÃ³geno totales",
+         "abrebiation":"NOX",
+         "date":"2017-06-27T00:00:00.000Z",
+         "technique":"Quimioluminiscencia",
+         "period":"datos por hora",
+         "values":[
+            {
+               "valor":142,
+               "estado":"Pasado",
+               "date":"2017-06-27T00:00:00.000Z"
+            },
+            {
+               "valor":62,
+               "estado":"Pasado",
+               "date":"2017-06-27T01:00:00.000Z"
+            },
+            {
+               "valor":47,
+               "estado":"Pasado",
+               "date":"2017-06-27T02:00:00.000Z"
+            },
+            {
+               "valor":31,
+               "estado":"Pasado",
+               "date":"2017-06-27T03:00:00.000Z"
+            },
+            {
+               "valor":31,
+               "estado":"Pasado",
+               "date":"2017-06-27T04:00:00.000Z"
+            },
+            {
+               "valor":27,
+               "estado":"Pasado",
+               "date":"2017-06-27T05:00:00.000Z"
+            },
+            {
+               "valor":32,
+               "estado":"Pasado",
+               "date":"2017-06-27T06:00:00.000Z"
+            },
+            {
+               "valor":40,
+               "estado":"Pasado",
+               "date":"2017-06-27T07:00:00.000Z"
+            },
+            {
+               "valor":53,
+               "estado":"Pasado",
+               "date":"2017-06-27T08:00:00.000Z"
+            },
+            {
+               "valor":56,
+               "estado":"Pasado",
+               "date":"2017-06-27T09:00:00.000Z"
+            },
+            {
+               "valor":58,
+               "estado":"Pasado",
+               "date":"2017-06-27T10:00:00.000Z"
+            },
+            {
+               "valor":56,
+               "estado":"Pasado",
+               "date":"2017-06-27T11:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T12:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T13:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T14:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T15:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T16:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T17:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T18:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T19:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T20:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T21:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T22:00:00.000Z"
+            },
+            {
+               "valor":0,
+               "estado":"Pendiente",
+               "date":"2017-06-27T23:00:00.000Z"
+            }
+         ]
+      }
+   }
+]
+```
+
+**Importante**
+En ocasiones pueden aparecer u omitirse datos de mediciones de algunas estaciones. Esto se debe a que [el algoritmo](https://github.com/Fictizia/aireMAD/blob/master/scheduled_tasks/utils/conversions.js) que analiza la información solo trabaja con valores conocidos en la documentación oficial del Ayuntamiento. Si detectas alguna anomalía, puedes notificarlo con un issue... o mejorar [el algoritmo](https://github.com/Fictizia/aireMAD/blob/master/scheduled_tasks/utils/conversions.js) con un Pull Request (PR).
+
+**[Documentación sobre la fuente](https://github.com/Fictizia/aireMAD/wiki/Datos#poluci%C3%B3n)**
+
+**Documentación interactiva del endpoint**
+- [/pollution/](http://docs.airemad.apiary.io/#reference/0/get-all-pollution-data)
+- [/pollution/{id}](http://docs.airemad.apiary.io/#reference/0/retrive-pollution-details-in-a-specific-station/station-s004)
+
+
+### /weather/{id}
+
+Existen 34 estaciones que corresponden con la posición de cada una de las estaciones disponibles.
+
+Ademas existe una estación `id: "global"` que facilita una media de toda la ciudad.
+
+Se incluye información actual y la previsión actual para los próximos 4 días en bloques de 3 horas.
+
+**Ejemplo**
+
+```json
+[{
+   "cod":"200",
+   "message":0.0042,
+   "cnt":36,
+   "list":[
+      {
+         "dt":1495886400,
+         "main":{
+            "temp":29.88,
+            "temp_min":29.88,
+            "temp_max":30.96,
+            "pressure":955.61,
+            "sea_level":1026.51,
+            "grnd_level":955.61,
+            "humidity":31,
+            "temp_kf":-1.08
+         },
+         "weather":[
+            {
+               "id":800,
+               "main":"Clear",
+               "description":"cielo claro",
+               "icon":"01d"
+            }
+         ],
+         "clouds":{
+            "all":0
+         },
+         "wind":{
+            "speed":4.37,
+            "deg":150.503
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-27 12:00:00"
+      },
+      {
+         "dt":1495897200,
+         "main":{
+            "temp":31.84,
+            "temp_min":31.84,
+            "temp_max":32.65,
+            "pressure":953.85,
+            "sea_level":1024.54,
+            "grnd_level":953.85,
+            "humidity":24,
+            "temp_kf":-0.81
+         },
+         "weather":[
+            {
+               "id":801,
+               "main":"Clouds",
+               "description":"algo de nubes",
+               "icon":"02d"
+            }
+         ],
+         "clouds":{
+            "all":20
+         },
+         "wind":{
+            "speed":6.26,
+            "deg":153.502
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-27 15:00:00"
+      },
+      {
+         "dt":1495908000,
+         "main":{
+            "temp":29.54,
+            "temp_min":29.54,
+            "temp_max":30.08,
+            "pressure":953.5,
+            "sea_level":1024.53,
+            "grnd_level":953.5,
+            "humidity":32,
+            "temp_kf":-0.54
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10d"
+            }
+         ],
+         "clouds":{
+            "all":48
+         },
+         "wind":{
+            "speed":4.83,
+            "deg":173.501
+         },
+         "rain":{
+            "3h":0.31
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-27 18:00:00"
+      },
+      {
+         "dt":1495918800,
+         "main":{
+            "temp":22.89,
+            "temp_min":22.89,
+            "temp_max":23.16,
+            "pressure":955.39,
+            "sea_level":1026.6,
+            "grnd_level":955.39,
+            "humidity":51,
+            "temp_kf":-0.27
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":68
+         },
+         "wind":{
+            "speed":1.51,
+            "deg":175.508
+         },
+         "rain":{
+            "3h":0.29
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-27 21:00:00"
+      },
+      {
+         "dt":1495929600,
+         "main":{
+            "temp":22.32,
+            "temp_min":22.32,
+            "temp_max":22.32,
+            "pressure":956.53,
+            "sea_level":1028.14,
+            "grnd_level":956.53,
+            "humidity":35,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":20
+         },
+         "wind":{
+            "speed":5.67,
+            "deg":137.006
+         },
+         "rain":{
+            "3h":0.25
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-28 00:00:00"
+      },
+      {
+         "dt":1495940400,
+         "main":{
+            "temp":20.31,
+            "temp_min":20.31,
+            "temp_max":20.31,
+            "pressure":956.46,
+            "sea_level":1028.36,
+            "grnd_level":956.46,
+            "humidity":33,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":801,
+               "main":"Clouds",
+               "description":"algo de nubes",
+               "icon":"02n"
+            }
+         ],
+         "clouds":{
+            "all":24
+         },
+         "wind":{
+            "speed":6.7,
+            "deg":134.001
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-28 03:00:00"
+      },
+      {
+         "dt":1495951200,
+         "main":{
+            "temp":19.57,
+            "temp_min":19.57,
+            "temp_max":19.57,
+            "pressure":957.53,
+            "sea_level":1029.56,
+            "grnd_level":957.53,
+            "humidity":38,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":803,
+               "main":"Clouds",
+               "description":"nubes rotas",
+               "icon":"04d"
+            }
+         ],
+         "clouds":{
+            "all":76
+         },
+         "wind":{
+            "speed":5.86,
+            "deg":137.001
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-28 06:00:00"
+      },
+      {
+         "dt":1495962000,
+         "main":{
+            "temp":24.47,
+            "temp_min":24.47,
+            "temp_max":24.47,
+            "pressure":958.43,
+            "sea_level":1029.93,
+            "grnd_level":958.43,
+            "humidity":33,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":802,
+               "main":"Clouds",
+               "description":"nubes dispersas",
+               "icon":"03d"
+            }
+         ],
+         "clouds":{
+            "all":32
+         },
+         "wind":{
+            "speed":5.71,
+            "deg":150.502
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-28 09:00:00"
+      },
+      {
+         "dt":1495972800,
+         "main":{
+            "temp":28.91,
+            "temp_min":28.91,
+            "temp_max":28.91,
+            "pressure":957.44,
+            "sea_level":1028.62,
+            "grnd_level":957.44,
+            "humidity":29,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":801,
+               "main":"Clouds",
+               "description":"algo de nubes",
+               "icon":"02d"
+            }
+         ],
+         "clouds":{
+            "all":12
+         },
+         "wind":{
+            "speed":5.82,
+            "deg":155.502
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-28 12:00:00"
+      },
+      {
+         "dt":1495983600,
+         "main":{
+            "temp":31.54,
+            "temp_min":31.54,
+            "temp_max":31.54,
+            "pressure":955.57,
+            "sea_level":1026.57,
+            "grnd_level":955.57,
+            "humidity":25,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":801,
+               "main":"Clouds",
+               "description":"algo de nubes",
+               "icon":"02d"
+            }
+         ],
+         "clouds":{
+            "all":24
+         },
+         "wind":{
+            "speed":5.42,
+            "deg":157.003
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-28 15:00:00"
+      },
+      {
+         "dt":1495994400,
+         "main":{
+            "temp":30.69,
+            "temp_min":30.69,
+            "temp_max":30.69,
+            "pressure":954.55,
+            "sea_level":1025.67,
+            "grnd_level":954.55,
+            "humidity":23,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":803,
+               "main":"Clouds",
+               "description":"nubes rotas",
+               "icon":"04d"
+            }
+         ],
+         "clouds":{
+            "all":76
+         },
+         "wind":{
+            "speed":3.83,
+            "deg":164.002
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-28 18:00:00"
+      },
+      {
+         "dt":1496005200,
+         "main":{
+            "temp":23.2,
+            "temp_min":23.2,
+            "temp_max":23.2,
+            "pressure":955.53,
+            "sea_level":1026.93,
+            "grnd_level":955.53,
+            "humidity":59,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":68
+         },
+         "wind":{
+            "speed":2.32,
+            "deg":170.005
+         },
+         "rain":{
+            "3h":0.63
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-28 21:00:00"
+      },
+      {
+         "dt":1496016000,
+         "main":{
+            "temp":20.92,
+            "temp_min":20.92,
+            "temp_max":20.92,
+            "pressure":956.22,
+            "sea_level":1027.84,
+            "grnd_level":956.22,
+            "humidity":56,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":804,
+               "main":"Clouds",
+               "description":"nubes",
+               "icon":"04n"
+            }
+         ],
+         "clouds":{
+            "all":92
+         },
+         "wind":{
+            "speed":4.02,
+            "deg":133.501
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-29 00:00:00"
+      },
+      {
+         "dt":1496026800,
+         "main":{
+            "temp":17.36,
+            "temp_min":17.36,
+            "temp_max":17.36,
+            "pressure":956.64,
+            "sea_level":1028.47,
+            "grnd_level":956.64,
+            "humidity":72,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":32
+         },
+         "wind":{
+            "speed":3.51,
+            "deg":131.503
+         },
+         "rain":{
+            "3h":0.49
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-29 03:00:00"
+      },
+      {
+         "dt":1496037600,
+         "main":{
+            "temp":16.39,
+            "temp_min":16.39,
+            "temp_max":16.39,
+            "pressure":956.99,
+            "sea_level":1029.13,
+            "grnd_level":956.99,
+            "humidity":76,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10d"
+            }
+         ],
+         "clouds":{
+            "all":24
+         },
+         "wind":{
+            "speed":1.89,
+            "deg":47.5017
+         },
+         "rain":{
+            "3h":0.88
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-29 06:00:00"
+      },
+      {
+         "dt":1496048400,
+         "main":{
+            "temp":22.81,
+            "temp_min":22.81,
+            "temp_max":22.81,
+            "pressure":957.74,
+            "sea_level":1029.49,
+            "grnd_level":957.74,
+            "humidity":43,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":804,
+               "main":"Clouds",
+               "description":"nubes",
+               "icon":"04d"
+            }
+         ],
+         "clouds":{
+            "all":88
+         },
+         "wind":{
+            "speed":1.94,
+            "deg":67.5058
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-29 09:00:00"
+      },
+      {
+         "dt":1496059200,
+         "main":{
+            "temp":20.31,
+            "temp_min":20.31,
+            "temp_max":20.31,
+            "pressure":958.56,
+            "sea_level":1030.11,
+            "grnd_level":958.56,
+            "humidity":75,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10d"
+            }
+         ],
+         "clouds":{
+            "all":80
+         },
+         "wind":{
+            "speed":1.31,
+            "deg":270
+         },
+         "rain":{
+            "3h":2.18
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-29 12:00:00"
+      },
+      {
+         "dt":1496070000,
+         "main":{
+            "temp":18.59,
+            "temp_min":18.59,
+            "temp_max":18.59,
+            "pressure":957.78,
+            "sea_level":1029.05,
+            "grnd_level":957.78,
+            "humidity":92,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10d"
+            }
+         ],
+         "clouds":{
+            "all":92
+         },
+         "wind":{
+            "speed":1.77,
+            "deg":317.508
+         },
+         "rain":{
+            "3h":2.89
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-29 15:00:00"
+      },
+      {
+         "dt":1496080800,
+         "main":{
+            "temp":18.1,
+            "temp_min":18.1,
+            "temp_max":18.1,
+            "pressure":957.1,
+            "sea_level":1028.38,
+            "grnd_level":957.1,
+            "humidity":87,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10d"
+            }
+         ],
+         "clouds":{
+            "all":64
+         },
+         "wind":{
+            "speed":2.12,
+            "deg":357.002
+         },
+         "rain":{
+            "3h":1.29
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-29 18:00:00"
+      },
+      {
+         "dt":1496091600,
+         "main":{
+            "temp":14.93,
+            "temp_min":14.93,
+            "temp_max":14.93,
+            "pressure":957.43,
+            "sea_level":1028.96,
+            "grnd_level":957.43,
+            "humidity":98,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":501,
+               "main":"Rain",
+               "description":"lluvia moderada",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":32
+         },
+         "wind":{
+            "speed":1.42,
+            "deg":352.504
+         },
+         "rain":{
+            "3h":3.12
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-29 21:00:00"
+      },
+      {
+         "dt":1496102400,
+         "main":{
+            "temp":14.01,
+            "temp_min":14.01,
+            "temp_max":14.01,
+            "pressure":957.23,
+            "sea_level":1028.96,
+            "grnd_level":957.23,
+            "humidity":95,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":501,
+               "main":"Rain",
+               "description":"lluvia moderada",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":48
+         },
+         "wind":{
+            "speed":1.41,
+            "deg":7.50214
+         },
+         "rain":{
+            "3h":3.55
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-30 00:00:00"
+      },
+      {
+         "dt":1496113200,
+         "main":{
+            "temp":13.07,
+            "temp_min":13.07,
+            "temp_max":13.07,
+            "pressure":956.42,
+            "sea_level":1028.49,
+            "grnd_level":956.42,
+            "humidity":94,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":36
+         },
+         "wind":{
+            "speed":1.51,
+            "deg":17.5002
+         },
+         "rain":{
+            "3h":0.7
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-30 03:00:00"
+      },
+      {
+         "dt":1496124000,
+         "main":{
+            "temp":14.31,
+            "temp_min":14.31,
+            "temp_max":14.31,
+            "pressure":956.86,
+            "sea_level":1029.05,
+            "grnd_level":956.86,
+            "humidity":90,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":802,
+               "main":"Clouds",
+               "description":"nubes dispersas",
+               "icon":"03d"
+            }
+         ],
+         "clouds":{
+            "all":44
+         },
+         "wind":{
+            "speed":1.43,
+            "deg":58.5003
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-30 06:00:00"
+      },
+      {
+         "dt":1496134800,
+         "main":{
+            "temp":19.64,
+            "temp_min":19.64,
+            "temp_max":19.64,
+            "pressure":957.8,
+            "sea_level":1029.4,
+            "grnd_level":957.8,
+            "humidity":84,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":803,
+               "main":"Clouds",
+               "description":"nubes rotas",
+               "icon":"04d"
+            }
+         ],
+         "clouds":{
+            "all":56
+         },
+         "wind":{
+            "speed":2.41,
+            "deg":96.5005
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-30 09:00:00"
+      },
+      {
+         "dt":1496145600,
+         "main":{
+            "temp":23.1,
+            "temp_min":23.1,
+            "temp_max":23.1,
+            "pressure":957.16,
+            "sea_level":1028.47,
+            "grnd_level":957.16,
+            "humidity":74,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":800,
+               "main":"Clear",
+               "description":"cielo claro",
+               "icon":"01d"
+            }
+         ],
+         "clouds":{
+            "all":0
+         },
+         "wind":{
+            "speed":2.3,
+            "deg":67.5033
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-30 12:00:00"
+      },
+      {
+         "dt":1496156400,
+         "main":{
+            "temp":25.72,
+            "temp_min":25.72,
+            "temp_max":25.72,
+            "pressure":955.93,
+            "sea_level":1027.25,
+            "grnd_level":955.93,
+            "humidity":59,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":802,
+               "main":"Clouds",
+               "description":"nubes dispersas",
+               "icon":"03d"
+            }
+         ],
+         "clouds":{
+            "all":32
+         },
+         "wind":{
+            "speed":1.82,
+            "deg":57.5023
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-30 15:00:00"
+      },
+      {
+         "dt":1496167200,
+         "main":{
+            "temp":22.93,
+            "temp_min":22.93,
+            "temp_max":22.93,
+            "pressure":956.11,
+            "sea_level":1027.45,
+            "grnd_level":956.11,
+            "humidity":60,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10d"
+            }
+         ],
+         "clouds":{
+            "all":24
+         },
+         "wind":{
+            "speed":1.62,
+            "deg":93.501
+         },
+         "rain":{
+            "3h":0.12
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-30 18:00:00"
+      },
+      {
+         "dt":1496178000,
+         "main":{
+            "temp":15.12,
+            "temp_min":15.12,
+            "temp_max":15.12,
+            "pressure":957.92,
+            "sea_level":1029.41,
+            "grnd_level":957.92,
+            "humidity":96,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":501,
+               "main":"Rain",
+               "description":"lluvia moderada",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":56
+         },
+         "wind":{
+            "speed":0.96,
+            "deg":105.503
+         },
+         "rain":{
+            "3h":3.08
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-30 21:00:00"
+      },
+      {
+         "dt":1496188800,
+         "main":{
+            "temp":14.05,
+            "temp_min":14.05,
+            "temp_max":14.05,
+            "pressure":958.7,
+            "sea_level":1030.67,
+            "grnd_level":958.7,
+            "humidity":93,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":500,
+               "main":"Rain",
+               "description":"lluvia ligera",
+               "icon":"10n"
+            }
+         ],
+         "clouds":{
+            "all":56
+         },
+         "wind":{
+            "speed":1.42,
+            "deg":112.506
+         },
+         "rain":{
+            "3h":0.19
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-31 00:00:00"
+      },
+      {
+         "dt":1496199600,
+         "main":{
+            "temp":12.95,
+            "temp_min":12.95,
+            "temp_max":12.95,
+            "pressure":958.49,
+            "sea_level":1030.58,
+            "grnd_level":958.49,
+            "humidity":88,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":801,
+               "main":"Clouds",
+               "description":"algo de nubes",
+               "icon":"02n"
+            }
+         ],
+         "clouds":{
+            "all":12
+         },
+         "wind":{
+            "speed":1.66,
+            "deg":96.0016
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-31 03:00:00"
+      },
+      {
+         "dt":1496210400,
+         "main":{
+            "temp":14.16,
+            "temp_min":14.16,
+            "temp_max":14.16,
+            "pressure":959.21,
+            "sea_level":1031.36,
+            "grnd_level":959.21,
+            "humidity":82,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":800,
+               "main":"Clear",
+               "description":"cielo claro",
+               "icon":"01d"
+            }
+         ],
+         "clouds":{
+            "all":0
+         },
+         "wind":{
+            "speed":1.42,
+            "deg":60.5096
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-31 06:00:00"
+      },
+      {
+         "dt":1496221200,
+         "main":{
+            "temp":21.22,
+            "temp_min":21.22,
+            "temp_max":21.22,
+            "pressure":959.69,
+            "sea_level":1031.35,
+            "grnd_level":959.69,
+            "humidity":70,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":800,
+               "main":"Clear",
+               "description":"cielo claro",
+               "icon":"01d"
+            }
+         ],
+         "clouds":{
+            "all":0
+         },
+         "wind":{
+            "speed":2.07,
+            "deg":85.0028
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-31 09:00:00"
+      },
+      {
+         "dt":1496232000,
+         "main":{
+            "temp":25.18,
+            "temp_min":25.18,
+            "temp_max":25.18,
+            "pressure":958.76,
+            "sea_level":1029.97,
+            "grnd_level":958.76,
+            "humidity":60,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":800,
+               "main":"Clear",
+               "description":"cielo claro",
+               "icon":"01d"
+            }
+         ],
+         "clouds":{
+            "all":0
+         },
+         "wind":{
+            "speed":2.05,
+            "deg":148.507
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-31 12:00:00"
+      },
+      {
+         "dt":1496242800,
+         "main":{
+            "temp":27.14,
+            "temp_min":27.14,
+            "temp_max":27.14,
+            "pressure":957.1,
+            "sea_level":1028.06,
+            "grnd_level":957.1,
+            "humidity":49,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":800,
+               "main":"Clear",
+               "description":"cielo claro",
+               "icon":"02d"
+            }
+         ],
+         "clouds":{
+            "all":8
+         },
+         "wind":{
+            "speed":2.32,
+            "deg":154.501
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-31 15:00:00"
+      },
+      {
+         "dt":1496253600,
+         "main":{
+            "temp":26.66,
+            "temp_min":26.66,
+            "temp_max":26.66,
+            "pressure":956.5,
+            "sea_level":1027.47,
+            "grnd_level":956.5,
+            "humidity":41,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":802,
+               "main":"Clouds",
+               "description":"nubes dispersas",
+               "icon":"03d"
+            }
+         ],
+         "clouds":{
+            "all":36
+         },
+         "wind":{
+            "speed":2.36,
+            "deg":159.502
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"d"
+         },
+         "dt_txt":"2017-05-31 18:00:00"
+      },
+      {
+         "dt":1496264400,
+         "main":{
+            "temp":21.63,
+            "temp_min":21.63,
+            "temp_max":21.63,
+            "pressure":957.61,
+            "sea_level":1029.05,
+            "grnd_level":957.61,
+            "humidity":44,
+            "temp_kf":0
+         },
+         "weather":[
+            {
+               "id":801,
+               "main":"Clouds",
+               "description":"algo de nubes",
+               "icon":"02n"
+            }
+         ],
+         "clouds":{
+            "all":12
+         },
+         "wind":{
+            "speed":3.61,
+            "deg":155.507
+         },
+         "rain":{
+
+         },
+         "sys":{
+            "pod":"n"
+         },
+         "dt_txt":"2017-05-31 21:00:00"
+      }
+   ],
+   "city":{
+      "id":6544494,
+      "name":"City Center",
+      "coord":{
+         "lat":40.4183,
+         "lon":-3.7028
+      },
+      "country":"ES"
+   },
+   "id":"global",
+   "latitud":40.41694,
+   "longitud":-3.70361
+}]
+```
+
+**[Documentación sobre la fuente](https://github.com/Fictizia/aireMAD/wiki/Datos#meteorolog%C3%ADa)**
+
+**Documentación interactiva del endpoint**
+- [/weather/](http://docs.airemad.apiary.io/#reference/0/get-all-weather-data/all-stations)
+- [/weather/{id}](http://docs.airemad.apiary.io/#reference/0/retrive-weather-details-in-a-specific-station/station-p001)
+
+
+
+### /pollen/{id}
+
+Existen 3 estaciones.
+
+**Ejemplo**
+
+```json
+[
+   {
+      "name":"Barrio Salamanca",
+      "id":"P001",
+      "parametros":{
+         "Aliso":{
+            "medio":3,
+            "alto":5,
+            "muy_alto":10
+         },
+         "CupresÃ¡ceas/TaxÃ¡ceas":{
+            "medio":141,
+            "alto":244,
+            "muy_alto":597
+         },
+         "Fresno":{
+            "medio":13,
+            "alto":22,
+            "muy_alto":49
+         },
+         "Olivo":{
+            "medio":30,
+            "alto":63,
+            "muy_alto":190
+         },
+         "Plantago":{
+            "medio":15,
+            "alto":21,
+            "muy_alto":39
+         },
+         "PlÃ¡tano de paseo":{
+            "medio":62,
+            "alto":214,
+            "muy_alto":875
+         },
+         "GramÃ­neas":{
+            "medio":56,
+            "alto":83,
+            "muy_alto":150
+         }
+      },
+      "mediciones":{
+         "Aliso":{
+            "fecha":"2017-05-24Z",
+            "valor":0,
+            "resumen":"bajo"
+         },
+         "CupresÃ¡ceas/TaxÃ¡ceas":{
+            "fecha":"2017-05-24Z",
+            "valor":0,
+            "resumen":"bajo"
+         },
+         "Fresno":{
+            "fecha":"2017-05-24Z",
+            "valor":0,
+            "resumen":"bajo"
+         },
+         "Olivo":{
+            "fecha":"2017-05-24Z",
+            "valor":200,
+            "resumen":"muy alto"
+         },
+         "Plantago":{
+            "fecha":"2017-05-24Z",
+            "valor":10,
+            "resumen":"bajo"
+         },
+         "PlÃ¡tano de paseo":{
+            "fecha":"2017-05-24Z",
+            "valor":0,
+            "resumen":"bajo"
+         },
+         "GramÃ­neas":{
+            "fecha":"2017-05-24Z",
+            "valor":38,
+            "resumen":"bajo"
+         }
+      },
+      "UTM_longitud":442615,
+      "UTM_latitud":4476472,
+      "altura":26
+   }
+]
+```
+
+**[Documentación sobre la fuente](https://github.com/Fictizia/aireMAD/wiki/Datos#polen)**
+
+**Documentación interactiva del endpoint**
+- [/pollen/](http://docs.airemad.apiary.io/#reference/0/get-all-pollen-data/all-stations)
+- /pollen/{id}
+
+### /acustic/{id}
+
+Existen 29 estaciones.
+
+**Ejemplo**
+
+```json
+[
+   {
+      "id":"S001",
+      "name":"Paseo de Recoletos",
+      "total":{
+         "date":"2017-06-25T00:00:00.000Z",
+         "LAEQ":66.8,
+         "LA501":74.3,
+         "LA510":69.4,
+         "LA550":64.8,
+         "L590":56.3,
+         "LA599":48.2
+      },
+      "diurno":{
+         "date":"2017-06-25T00:00:00.000Z",
+         "LAEQ":67.9,
+         "LA501":76,
+         "LA510":69.9,
+         "LA550":66.2,
+         "L590":62.2,
+         "LA599":59.9
+      },
+      "vespertino":{
+         "date":"2017-06-25T00:00:00.000Z",
+         "LAEQ":66.8,
+         "LA501":74,
+         "LA510":69.3,
+         "LA550":65.2,
+         "L590":61.2,
+         "LA599":57.7
+      },
+      "nocturno":{
+         "date":"2017-06-25T00:00:00.000Z",
+         "LAEQ":64,
+         "LA501":71,
+         "LA510":68.1,
+         "LA550":59.8,
+         "L590":51.3,
+         "LA599":45.8
+      }
+   }
+]
+```
+
+**[Documentación sobre la fuente](https://github.com/Fictizia/aireMAD/wiki/Datos#contaminaci%C3%B3n-ac%C3%BAstica)**
+
+**Documentación interactiva del endpoint**
+- [/acustic/](http://docs.airemad.apiary.io/#reference/0/get-all-acustic-data/all-stations)
+- [/acustic/{id}](http://docs.airemad.apiary.io/#reference/0/retrive-acustic-details-in-a-specific-station/station-s004)
+
+
+### /flu
+
+Es global para toda la Comunidad de Madrid.
+
+**Ejemplo**
+
+```json
+{
+   "informe_url":"http://vgripe.isciii.es/gripe/PresentarHomeBoletin.do?boletin=1&bol=40582",
+   "informe_id":40582,
+   "informe_fecha":"2017-05-18",
+   "informe_numero":508,
+   "semana":19,
+   "madrid":{
+      "nivel_difusion":"Nula",
+      "nivel_intensidad":"Basal",
+      "muestras_centinelas_examinadas":1,
+      "porcentaje_muestras_positivas":0,
+      "tipo_dominante":"",
+      "tasa_100k":1.01
+   },
+   "detecciones_totales":{
+      "detecciones_centinela":{
+         "ANS":0,
+         "AH3":0,
+         "AH3N2":0,
+         "B":0,
+         "C":0,
+         "AnH1N1":0,
+         "AnH1":0
+      },
+      "detecciones_no_centinela":{
+         "ANS":0,
+         "AH3":0,
+         "AH3N2":0,
+         "B":1,
+         "C":0,
+         "AnH1N1":0,
+         "AnH1":0
+      }
+   }
+}
+```
+
+**[Documentación sobre la fuente](https://github.com/Fictizia/aireMAD/wiki/Datos#gripe)**
+
+**Documentación interactiva del endpoint**
+- [/flu/](http://docs.airemad.apiary.io/#reference/0/get-all-flu-data/all-stations)
